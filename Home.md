@@ -30,7 +30,7 @@ https://github.com/accellera-official/systemc
 
 https://github.com/verilator/verilator
 
-3. **Describing Register Transfer Level Hardware*
+3. **Describing Register Transfer Level Hardware**
 
 https://github.com/emacs-mirror/emacs
 
