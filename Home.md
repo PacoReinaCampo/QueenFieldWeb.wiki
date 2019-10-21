@@ -1,11 +1,13 @@
 # ABSTRACTION LEVELS
 
 1. System Level (C/C++)
+
 https://en.wikipedia.org/wiki/C_(programming_language)
 
 https://en.wikipedia.org/wiki/C%2B%2B
 
 2. Behavioral & Register Transfer Level (VHDL/(System)Verilog)
+
 https://en.wikipedia.org/wiki/VHDL
 
 https://en.wikipedia.org/wiki/SystemVerilog
