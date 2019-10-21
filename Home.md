@@ -10,11 +10,14 @@ https://en.wikipedia.org/wiki/C_(programming_language)
 https://en.wikipedia.org/wiki/C%2B%2B
 
 2. **Behavioral & Register Transfer Level (VHDL/(System)Verilog)**
+* **VHDL Hardware Description Language**
 
 https://en.wikipedia.org/wiki/VHDL
 
+* **SystemVerilog Hardware Description Language**
 https://en.wikipedia.org/wiki/SystemVerilog
 
+* **Verilog Hardware Description Language**
 https://en.wikipedia.org/wiki/Verilog
 
 3. **Logical Gate Level**
