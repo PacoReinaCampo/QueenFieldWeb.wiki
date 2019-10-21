@@ -1,28 +1,47 @@
-# Modeling Electronic Circuits
+# ABSTRACTION LEVELS
+
+## System Level (C/C++)
+## Behavioral & Register Transfer Level (VHDL/(System)Verilog)
+## Logical Gate Level
+## Physical Gate Level
+## Switch Level (GDS)
+
+# OPEN SOURCE TOOLS
+
+## Modeling System Level Hardware
 https://github.com/accellera-official/systemc
 
-# Describing Electronic Circuits
+## Simulating System Level System
+https://github.com/verilator/verilator
+
+## Describing Register Transfer Level Hardware
 https://github.com/emacs-mirror/emacs
 
-# Simulating Electronic Circuits
+## Simulating Register Transfer Level Hardware
 https://github.com/ghdl/ghdl
 
 https://github.com/steveicarus/iverilog
 
-# Verifying Electronic Circuits
+## Verifying Register Transfer Level Hardware
 https://github.com/YosysHQ/SymbiYosys
 
-# Translating Electronic Circuits
+## Translating Register Transfer Level Hardware
 https://github.com/YosysHQ/yosys
 
-# Synthesizing Electronic Circuits
+## Synthesizing Register Transfer Level Hardware
 https://github.com/YosysHQ/yosys
 
-# Placing Electronic Circuits
+## Placing Switch Level Hardware
 https://github.com/RTimothyEdwards/graywolf
 
-# Routing Electronic Circuits
+## Routing Switch Level Hardware
 https://github.com/RTimothyEdwards/qrouter
 
-# Printing Electronic Circuits
+## Printing Switch Level Hardware
 https://github.com/RTimothyEdwards/magic
+
+## Simulating Switch Level Hardware
+https://github.com/RTimothyEdwards/irsim
+
+## Verifying Switch Level Hardware
+https://github.com/RTimothyEdwards/netgen
