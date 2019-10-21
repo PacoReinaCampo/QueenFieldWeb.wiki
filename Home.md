@@ -15,9 +15,11 @@ https://en.wikipedia.org/wiki/C%2B%2B
 https://en.wikipedia.org/wiki/VHDL
 
 * **SystemVerilog Hardware Description Language**
+
 https://en.wikipedia.org/wiki/SystemVerilog
 
 * **Verilog Hardware Description Language**
+
 https://en.wikipedia.org/wiki/Verilog
 
 3. **Logical Gate Level**
