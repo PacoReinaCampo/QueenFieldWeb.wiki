@@ -34,7 +34,7 @@ https://en.wikipedia.org/wiki/GDSII
 
 https://github.com/accellera-official/systemc
 
-2. **Simulating System Level System**
+2. **Simulating System Level Hardware**
 
 https://github.com/verilator/verilator
 
