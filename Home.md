@@ -52,7 +52,7 @@ https://github.com/steveicarus/iverilog
 
 https://github.com/YosysHQ/SymbiYosys
 
-6. **Translating Register Transfer Level Hardware**
+6. **Optimizing Register Transfer Level Hardware**
 
 https://github.com/YosysHQ/yosys
 
