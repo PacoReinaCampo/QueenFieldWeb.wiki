@@ -42,6 +42,8 @@ https://github.com/verilator/verilator
 
 3. **Describing Register Transfer Level Hardware**
 
+A Hardware Description Language Editor is any editor that allows to generate hardware code.  Hardware Description Language is a specialized computer language used to describe the structure and behavior of digital logic circuits. It allows for the synthesis of a HDL into a netlist, which can then be synthesized, placed and routed to produce the set of masks used to create an integrated circuit.
+
 https://github.com/emacs-mirror/emacs
 
 4. **Simulating Register Transfer Level Hardware**
