@@ -52,6 +52,8 @@ https://github.com/steveicarus/iverilog
 
 5. **Verifying Register Transfer Level Hardware**
 
+A Hardware Description Language Verifier proves or disproves the correctness of intended algorithms underlying a hardware system with respect to a certain formal specification or property, using formal methods of mathematics. Formal verification uses modern techniques (SAT/SMT solvers, BDDs, etc.) to prove correctness by essentially doing an exhaustive search through the entire possible input space (formal proof).
+
 https://github.com/YosysHQ/SymbiYosys
 
 6. **Optimizing Register Transfer Level Hardware**
