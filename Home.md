@@ -36,6 +36,8 @@ https://github.com/accellera-official/systemc
 
 2. **Simulating System Level Hardware**
 
+A System Description Language Simulator (translator) is a computer program that translates computer code written in a Programming Language (the source language) into a Hardware Design Language (the target language). The compiler is primarily used for programs that translate source code from a high-level programming language to a low-level language to create an executable program.
+
 https://github.com/verilator/verilator
 
 3. **Describing Register Transfer Level Hardware**
