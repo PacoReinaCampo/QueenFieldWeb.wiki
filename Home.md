@@ -12,6 +12,8 @@ https://en.wikipedia.org/wiki/C%2B%2B
 2. **Behavioral & Register Transfer Level (VHDL/(System)Verilog)**
 * **VHDL Hardware Description Language**
 
+A Hardware Design Language Simulator uses mathematical models to replicate the behavior of an actual hardware device. Simulation software allows for modeling of circuit operation and is an invaluable analysis tool. Simulating a circuit’s behavior before actually building it can greatly improve design efficiency by making faulty designs known as such, and providing insight into the behavior of electronics circuit designs.
+
 https://en.wikipedia.org/wiki/VHDL
 
 * **SystemVerilog Hardware Description Language**
@@ -54,6 +56,8 @@ https://github.com/YosysHQ/SymbiYosys
 
 6. **Optimizing Register Transfer Level Hardware**
 
+A Hardware Description Language Optimizer finds an equivalent representation of the specified logic circuit under specified constraints (minimum area, pre-specified delay). This tool combines scalable logic optimization based on And-Inverter Graphs (AIGs), optimal-delay DAG-based technology mapping for look-up tables and standard cells, and innovative algorithms for sequential synthesis and verification.
+
 https://github.com/YosysHQ/yosys
 
 7. **Synthesizing Register Transfer Level Hardware**
@@ -62,9 +66,13 @@ https://github.com/YosysHQ/yosys
 
 8. **Placing Switch Level Hardware**
 
+A Standard Cell Placer takes a given synthesized circuit netlist together with a technology library and produces a valid placement layout. The layout is optimized according to the aforementioned objectives and ready for cell resizing and buffering, a step essential for timing and signal integrity satisfaction. Physical design flow are iterated a number of times until design closure is achieved.
+
 https://github.com/RTimothyEdwards/graywolf
 
 9. **Routing Switch Level Hardware**
+
+A Standard Cell Router takes pre-existing polygons consisting of pins on cells, and pre-existing wiring called pre-routes. Each of these polygons are associated with a net. The primary task of the router is to create geometries such that all terminals assigned to the same net are connected, no terminals assigned to different nets are connected, and all design rules are obeyed.
 
 https://github.com/RTimothyEdwards/qrouter
 
@@ -74,8 +82,12 @@ https://github.com/RTimothyEdwards/magic
 
 11. **Simulating Switch Level Hardware**
 
+A Standard Cell Simulator treats transistors as ideal switches. Extracted capacitance and lumped resistance values are used to make the switch a little bit more realistic than the ideal, using the RC time constants to predict the relative timing of events. This simulator represents a circuit in terms of its exact transistor structure but describes the electrical behavior in a highly idealized way.
+
 https://github.com/RTimothyEdwards/irsim
 
 12. **Verifying Switch Level Hardware**
+
+A Standard Cell Verifier compares netlists, a process known as LVS (Layout vs. Schematic). This step ensures that the geometry that has been laid out matches the expected circuit. The greatest need for LVS is in large analog or mixed-signal circuits that cannot be simulated in reasonable time. LVS can be done faster than simulation, and provides feedback that makes it easier to find errors.
 
 https://github.com/RTimothyEdwards/netgen
