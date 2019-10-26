@@ -32,6 +32,8 @@ https://en.wikipedia.org/wiki/GDSII
 
 1. **Modeling System Level Hardware**
 
+A System Design Language Editor is any editor that allows to generate software code. A System Design Language is a formal language, which comprises a Programming Language (input), producing a Hardware Description (output). Programming languages are used in computer programming to implement algorithms. The description of a programming language is  split into the two components of syntax (form) and semantics (meaning).
+
 https://github.com/accellera-official/systemc
 
 2. **Simulating System Level Hardware**
@@ -42,7 +44,7 @@ https://github.com/verilator/verilator
 
 3. **Describing Register Transfer Level Hardware**
 
-A Hardware Description Language Editor is any editor that allows to generate hardware code.  Hardware Description Language is a specialized computer language used to describe the structure and behavior of digital logic circuits. It allows for the synthesis of a HDL into a netlist, which can then be synthesized, placed and routed to produce the set of masks used to create an integrated circuit.
+A Hardware Description Language Editor is any editor that allows to generate hardware code. Hardware Description Language is a specialized computer language used to describe the structure and behavior of digital logic circuits. It allows for the synthesis of a HDL into a netlist, which can then be synthesized, placed and routed to produce the set of masks used to create an integrated circuit.
 
 https://github.com/emacs-mirror/emacs
 
@@ -85,6 +87,8 @@ A Standard Cell Router takes pre-existing polygons consisting of pins on cells, 
 https://github.com/RTimothyEdwards/qrouter
 
 10. **Printing Switch Level Hardware**
+
+A Standard Cell Editor allows to print a set of standard cells. standard cell methodology is an abstraction, whereby a low-level VLSI layout is encapsulated into a logical representation. A standard cell is a group of transistor and interconnect structures that provides a boolean logic function (AND, OR, XOR, XNOR, inverters) or a storage function (flipflop or latch).
 
 https://github.com/RTimothyEdwards/magic
 
