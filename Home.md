@@ -1,22 +1,18 @@
 # ABSTRACTION LEVELS
 
 1. **System Level (C/C++)**
-* **C Programming Language**
+* **SystemC System Description Language**
 
-https://en.wikipedia.org/wiki/C_(programming_language)
+https://en.wikipedia.org/wiki/SystemC
 
-* **C++ Programming Language**
+* **SystemVerilog System Description Language**
 
-https://en.wikipedia.org/wiki/C%2B%2B
+https://en.wikipedia.org/wiki/SystemVerilog
 
 2. **Behavioral & Register Transfer Level (VHDL/(System)Verilog)**
 * **VHDL Hardware Description Language**
 
 https://en.wikipedia.org/wiki/VHDL
-
-* **SystemVerilog Hardware Description Language**
-
-https://en.wikipedia.org/wiki/SystemVerilog
 
 * **Verilog Hardware Description Language**
 
@@ -88,7 +84,7 @@ https://github.com/RTimothyEdwards/qrouter
 
 10. **Printing Switch Level Hardware**
 
-A Standard Cell Editor allows to print a set of standard cells. standard cell methodology is an abstraction, whereby a low-level VLSI layout is encapsulated into a logical representation. A standard cell is a group of transistor and interconnect structures that provides a boolean logic function (AND, OR, XOR, XNOR, inverters) or a storage function (flipflop or latch).
+A Standard Cell Editor allows to print a set of standard cells. The standard cell methodology is an abstraction, whereby a low-level VLSI layout is encapsulated into a logical representation. A standard cell is a group of transistor and interconnect structures that provides a boolean logic function (AND, OR, XOR, XNOR, inverters) or a storage function (flipflop or latch).
 
 https://github.com/RTimothyEdwards/magic
 
