@@ -1,6 +1,6 @@
 # ABSTRACTION LEVELS
 
-1. **System Level (C/C++)**
+1. **System Level (SystemC/SystemVerilog)**
 * **SystemC System Description Language**
 
 https://en.wikipedia.org/wiki/SystemC
@@ -9,7 +9,7 @@ https://en.wikipedia.org/wiki/SystemC
 
 https://en.wikipedia.org/wiki/SystemVerilog
 
-2. **Behavioral & Register Transfer Level (VHDL/(System)Verilog)**
+2. **Behavioral & Register Transfer Level (VHDL/Verilog)**
 * **VHDL Hardware Description Language**
 
 https://en.wikipedia.org/wiki/VHDL
