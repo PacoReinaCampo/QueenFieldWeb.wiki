@@ -66,7 +66,7 @@ https://github.com/YosysHQ/yosys
 
 7. **Synthesizing Register Transfer Level Hardware**
 
-A Hardware Design Language Synthesizer  turns a RTL implementation into a Logical Gates Level implementation. Logical design is a step in the standard design cycle in which the functional design of an electronic circuit is converted into the representation which captures logic operations, arithmetic operations, control flow, etc. In EDA parts of the logical design is automated using  synthesis tools based on the behavioral description of the circuit.
+A Hardware Description Language Synthesizer turns a RTL implementation into a Logical Gate Level implementation. Logical design is a step in the standard design cycle in which the functional design of an electronic circuit is converted into the representation which captures logic operations, arithmetic operations, control flow, etc. In EDA parts of the logical design is automated using  synthesis tools based on the behavioral description of the circuit.
 
 https://github.com/YosysHQ/yosys
 
