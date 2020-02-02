@@ -18,9 +18,7 @@ https://en.wikipedia.org/wiki/VHDL
 
 https://en.wikipedia.org/wiki/Verilog
 
-3. **Logical Gate Level**
-4. **Physical Gate Level**
-5. **Switch Level (GDS)**
+3. **Logical Gate & Physical Gate & Switch Level**
 
 https://en.wikipedia.org/wiki/GDSII
 
