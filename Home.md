@@ -1,6 +1,9 @@
 # ABSTRACTION LEVELS
 
 1. **System Level (SystemC/SystemVerilog)**
+
+The System Level abstraction of a system only looks at its biggest building blocks like processing units or peripheral devices. At this level the circuit is usually described using traditional programming languages like SystemC or SystemVerilog. Sometimes special software libraries are used that are aimed at simulation circuits on the system level. The IEEE 1685-2009 standard defines the IP-XACT file format that can be used to represent designs on the system level and building blocks that can be used in such system level designs.
+
 * **SystemC System Description Language**
 
 https://en.wikipedia.org/wiki/SystemC
@@ -10,6 +13,11 @@ https://en.wikipedia.org/wiki/SystemC
 https://en.wikipedia.org/wiki/SystemVerilog
 
 2. **Behavioral & Register Transfer Level (VHDL/Verilog)**
+
+At the Behavioural Level abstraction a language aimed at hardware description such as Verilog or VHDL is used to describe the circuit, but so-called behavioural modeling is used in at least part of the circuit description. In behavioural modeling there must be a language feature that allows for imperative programming to be used to describe data paths and registers. This is the always -block in Verilog and the process -block in VHDL.
+
+A design in Register Transfer Level representation is usually stored using HDLs like Verilog and VHDL. But only a very limited subset of features is used, namely minimalistic always blocks (Verilog) or process blocks (VHDL) that model the register type used and unconditional assignments for the datapath logic. The use of HDLs on this level simplifies simulation as no additional tools are required to simulate a design in Register Transfer Level representation.
+
 * **VHDL Hardware Description Language**
 
 https://en.wikipedia.org/wiki/VHDL
@@ -19,6 +27,12 @@ https://en.wikipedia.org/wiki/VHDL
 https://en.wikipedia.org/wiki/Verilog
 
 3. **Logical Gate & Physical Gate & Switch Level**
+
+At the Logical Gate Level the design is represented by a netlist that uses only cells from a small number of single-bit cells, such as basic logic gates (AND, OR, NOT, XOR, etc.) and registers (usually D-Type Flip-flops). A number of netlist formats exists that can be used on this level such as the Electronic Design Interchange Format (EDIF), but for ease of simulation often a HDL netlist is used. The latter is a HDL file (Verilog or VHDL) that only uses the most basic language constructs for instantiation and connecting of cells.
+
+On the Physical Gate Level only gates are used that are physically available on the target architecture. In some cases this may only be NAND, NOR and NOT gates as well as D-Type registers. In the case of an FPGA-based design the Physical Gate Level representation is a netlist of LUTs with optional output registers, as these are the basic building blocks of FPGA logic cells.
+
+A Switch Level representation of a circuit is a netlist utilizing single transistors as cells. Switch Level modeling is possible in Verilog and VHDL, but is seldom used in modern designs, as in modern digital ASIC or FPGA flows the physical gates are considered the atomic build blocks of the logic circuit.
 
 https://en.wikipedia.org/wiki/GDSII
 
